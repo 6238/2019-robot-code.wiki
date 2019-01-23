@@ -9,7 +9,7 @@ In this repo, we are going to follow the Pull Request workflow for working with 
 **Prerequisite**:
 0. Download the code via a `git clone` to your local machine.
 ```
-git clone https://github.com/6238/2018-robot-code.git
+git clone https://github.com/6238/2019-robot-code.git
 ```
 ---------------
 **Normal Flow**
@@ -21,7 +21,7 @@ git clone https://github.com/6238/2018-robot-code.git
 6. After making the changes, type `git status` to ensure that the changes show up in the git log.
 7. The commit those changes to your branch with `git commit -a -m "SOME MESSAGE THAT TELLS ME WHAT THIS IS"`
 8. After committing the changes, push the changes from your local branch up to the github repo using `git push origin BRANCH_NAME`
-9. When you get the confirmation about the push, go ahead and go to the repo ([Github Repo 2018](https://github.com/6238/2018-robot-code)) and create a Pull Request. Make sure to select Master as the destination branch and your branch as the source. Remember: Source -> Master.
+9. When you get the confirmation about the push, go ahead and go to the repo ([Github Repo 2019](https://github.com/6238/2019-robot-code)) and create a Pull Request. Make sure to select Master as the destination branch and your branch as the source. Remember: Source -> Master.
 10. Ask your friends in programming to review your code. When 2 people approve your code, congrats! Its ready to merge into master.
 11. Press the merge button and see your dreams come true!
 
